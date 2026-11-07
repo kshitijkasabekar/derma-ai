@@ -1,3 +1,9 @@
+# Project data / secrets
+.env
+unbiased_dataset/
+*.jpg
+*.h5
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
