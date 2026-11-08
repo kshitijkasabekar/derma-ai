@@ -1,0 +1,34 @@
+[
+  {
+    "class": "Acne and Rosacea Photos",
+    "short_name": "acne_rosacea",
+    "precision": 0.6,
+    "recall": 0.8671875,
+    "f1": 0.7092651757188498,
+    "support": 128
+  },
+  {
+    "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+    "short_name": "malignant",
+    "precision": 0.9130434782608695,
+    "recall": 0.6086956521739131,
+    "f1": 0.7304347826086957,
+    "support": 207
+  },
+  {
+    "class": "Eczema Photos",
+    "short_name": "eczema",
+    "precision": 0.7339055793991416,
+    "recall": 0.7990654205607477,
+    "f1": 0.7651006711409396,
+    "support": 214
+  },
+  {
+    "class": "Nail Fungus and other Nail Disease",
+    "short_name": "nail",
+    "precision": 0.88268156424581,
+    "recall": 0.8494623655913979,
+    "f1": 0.8657534246575342,
+    "support": 186
+  }
+]

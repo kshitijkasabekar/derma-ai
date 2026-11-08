@@ -1,0 +1,5 @@
+class,short_name,precision,recall,f1,support
+Acne and Rosacea Photos,acne_rosacea,0.6,0.8671875,0.7092651757188498,128
+Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,malignant,0.9130434782608695,0.6086956521739131,0.7304347826086957,207
+Eczema Photos,eczema,0.7339055793991416,0.7990654205607477,0.7651006711409396,214
+Nail Fungus and other Nail Disease,nail,0.88268156424581,0.8494623655913979,0.8657534246575342,186

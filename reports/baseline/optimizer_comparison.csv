@@ -1,0 +1,6 @@
+optimizer,status,reason,weights_path,accuracy,macro_f1,malignant_recall,malignant_precision,malignant_f1,n_samples
+adam,evaluated,,vgg16_adam.h5,0.7700680272108843,0.7676385135315048,0.6086956521739131,0.9130434782608695,0.7304347826086957,735.0
+sgd,missing_weights,Weights not found; retrain in Phase 2 or place vgg16_sgd.h5 in repo root.,,,,,,,
+adagrad,missing_weights,Weights not found; retrain in Phase 2 or place vgg16_adagrad.h5 in repo root.,,,,,,,
+adadelta,missing_weights,Weights not found; retrain in Phase 2 or place vgg16_adadelta.h5 in repo root.,,,,,,,
+nadam,missing_weights,Weights not found; retrain in Phase 2 or place vgg16_nadam.h5 in repo root.,,,,,,,

@@ -1,0 +1,10 @@
+                                                                    precision    recall  f1-score   support
+
+                                           Acne and Rosacea Photos     0.6000    0.8672    0.7093       128
+Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions     0.9130    0.6087    0.7304       207
+                                                     Eczema Photos     0.7339    0.7991    0.7651       214
+                                Nail Fungus and other Nail Disease     0.8827    0.8495    0.8658       186
+
+                                                          accuracy                         0.7701       735
+                                                         macro avg     0.7824    0.7811    0.7676       735
+                                                      weighted avg     0.7987    0.7701    0.7711       735

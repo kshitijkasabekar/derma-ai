@@ -1,0 +1,166 @@
+{
+  "overall": {
+    "accuracy": 0.7700680272108843,
+    "macro_f1": 0.7676385135315048,
+    "weighted_f1": 0.7710852014999663,
+    "malignant_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+    "malignant_recall": 0.6086956521739131,
+    "malignant_precision": 0.9130434782608695,
+    "malignant_f1": 0.7304347826086957,
+    "n_samples": 735,
+    "mean_top1_confidence": 0.775651216506958
+  },
+  "per_class": [
+    {
+      "class": "Acne and Rosacea Photos",
+      "short_name": "acne_rosacea",
+      "precision": 0.6,
+      "recall": 0.8671875,
+      "f1": 0.7092651757188498,
+      "support": 128
+    },
+    {
+      "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "short_name": "malignant",
+      "precision": 0.9130434782608695,
+      "recall": 0.6086956521739131,
+      "f1": 0.7304347826086957,
+      "support": 207
+    },
+    {
+      "class": "Eczema Photos",
+      "short_name": "eczema",
+      "precision": 0.7339055793991416,
+      "recall": 0.7990654205607477,
+      "f1": 0.7651006711409396,
+      "support": 214
+    },
+    {
+      "class": "Nail Fungus and other Nail Disease",
+      "short_name": "nail",
+      "precision": 0.88268156424581,
+      "recall": 0.8494623655913979,
+      "f1": 0.8657534246575342,
+      "support": 186
+    }
+  ],
+  "confusion_matrix_raw": [
+    [
+      111,
+      1,
+      14,
+      2
+    ],
+    [
+      39,
+      126,
+      32,
+      10
+    ],
+    [
+      27,
+      7,
+      171,
+      9
+    ],
+    [
+      8,
+      4,
+      16,
+      158
+    ]
+  ],
+  "confusion_matrix_normalized": [
+    [
+      0.8671875,
+      0.0078125,
+      0.109375,
+      0.015625
+    ],
+    [
+      0.18840579710144928,
+      0.6086956521739131,
+      0.15458937198067632,
+      0.04830917874396135
+    ],
+    [
+      0.1261682242990654,
+      0.03271028037383177,
+      0.7990654205607477,
+      0.04205607476635514
+    ],
+    [
+      0.043010752688172046,
+      0.021505376344086023,
+      0.08602150537634409,
+      0.8494623655913979
+    ]
+  ],
+  "classification_report": "                                                                    precision    recall  f1-score   support\n\n                                           Acne and Rosacea Photos     0.6000    0.8672    0.7093       128\nActinic Keratosis Basal Cell Carcinoma and other Malignant Lesions     0.9130    0.6087    0.7304       207\n                                                     Eczema Photos     0.7339    0.7991    0.7651       214\n                                Nail Fungus and other Nail Disease     0.8827    0.8495    0.8658       186\n\n                                                          accuracy                         0.7701       735\n                                                         macro avg     0.7824    0.7811    0.7676       735\n                                                      weighted avg     0.7987    0.7701    0.7711       735\n",
+  "unseen_original_test_subset": {
+    "n_samples": 158,
+    "overall": {
+      "accuracy": 0.7531645569620253,
+      "macro_f1": 0.758566928720375,
+      "weighted_f1": 0.7563032651399308,
+      "malignant_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "malignant_recall": 0.6341463414634146,
+      "malignant_precision": 0.8387096774193549,
+      "malignant_f1": 0.7222222222222222,
+      "n_samples": 158,
+      "mean_top1_confidence": 0.7558562755584717
+    },
+    "per_class": [
+      {
+        "class": "Acne and Rosacea Photos",
+        "short_name": "acne_rosacea",
+        "precision": 0.6530612244897959,
+        "recall": 0.8,
+        "f1": 0.7191011235955056,
+        "support": 40
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "short_name": "malignant",
+        "precision": 0.8387096774193549,
+        "recall": 0.6341463414634146,
+        "f1": 0.7222222222222222,
+        "support": 41
+      },
+      {
+        "class": "Eczema Photos",
+        "short_name": "eczema",
+        "precision": 0.6666666666666666,
+        "recall": 0.8,
+        "f1": 0.7272727272727273,
+        "support": 40
+      },
+      {
+        "class": "Nail Fungus and other Nail Disease",
+        "short_name": "nail",
+        "precision": 0.9666666666666667,
+        "recall": 0.7837837837837838,
+        "f1": 0.8656716417910447,
+        "support": 37
+      }
+    ]
+  },
+  "meta": {
+    "generated_utc": "2026-11-08T06:38:49.809610+00:00",
+    "weights_path": "vgg16_adam.h5",
+    "split": "test",
+    "tag": "vgg16_adam",
+    "class_names": [
+      "Acne and Rosacea Photos",
+      "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "Eczema Photos",
+      "Nail Fungus and other Nail Disease"
+    ],
+    "original_folder_overlap": {
+      "original_train": 577,
+      "original_test": 158,
+      "other": 0
+    },
+    "note": "This checkpoint was trained on the original unbiased_dataset/train folder. The Phase-0 held-out test set reassigns images across splits, so some evaluation images may have been seen during original training. Prefer `unseen_original_test_subset` for a less optimistic read of this legacy checkpoint; full-split metrics remain the Phase-1 official numbers for the new split manifests."
+  }
+}
