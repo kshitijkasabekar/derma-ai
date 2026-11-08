@@ -1,0 +1,52 @@
+{
+  "generated_utc": "2026-11-08T06:25:35.910448+00:00",
+  "seed": 42,
+  "phash_threshold": 5,
+  "test_fraction": 0.15,
+  "val_fraction": 0.15,
+  "original_distribution": {
+    "train": {
+      "Acne and Rosacea Photos": 840,
+      "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions": 1149,
+      "Eczema Photos": 1235,
+      "Nail Fungus and other Nail Disease": 1040
+    },
+    "train_total": 4264,
+    "test": {
+      "Acne and Rosacea Photos": 311,
+      "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions": 288,
+      "Eczema Photos": 309,
+      "Nail Fungus and other Nail Disease": 261
+    },
+    "test_total": 1169,
+    "grand_total": 5433
+  },
+  "exact_md5_leak_pairs": 356,
+  "exact_md5_unique_train_files": 350,
+  "exact_md5_unique_test_files": 334,
+  "near_phash_leak_pairs": 22,
+  "near_phash_unique_train_files": 22,
+  "near_phash_unique_test_files": 19,
+  "any_leak_unique_files": 719,
+  "clusters": 4897,
+  "discarded_duplicates": 536,
+  "official_split_counts": {
+    "train": 3427,
+    "test": 735,
+    "val": 735
+  },
+  "official_split_by_class": {
+    "test|Acne and Rosacea Photos": 128,
+    "test|Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions": 207,
+    "test|Eczema Photos": 214,
+    "test|Nail Fungus and other Nail Disease": 186,
+    "train|Acne and Rosacea Photos": 595,
+    "train|Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions": 967,
+    "train|Eczema Photos": 997,
+    "train|Nail Fungus and other Nail Disease": 868,
+    "val|Acne and Rosacea Photos": 128,
+    "val|Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions": 207,
+    "val|Eczema Photos": 214,
+    "val|Nail Fungus and other Nail Disease": 186
+  }
+}
