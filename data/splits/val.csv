@@ -1,0 +1,736 @@
+path,label,split
+unbiased_dataset/test/Acne and Rosacea Photos/07RosaceaFulFAce.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/ComedonesEars-1.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/Forest-2.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/Hidradenitis-Suppurativa-Areola-2.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-closed-comedo-003.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-closed-comedo-24.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-cystic-19.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-cystic-30.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-cystic-95.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-cystic-97.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-excoriated-12.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-infantile-6.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-open-comedo-16.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-open-comedo-36.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-open-comedo-58.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-pustular-22.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-pustular-59.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/acne-scar-5.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/hidradenitis-suppurativa-2.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/hidradenitis-suppurativa-21.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/hidradenitis-suppurativa-40.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/hidradenitis-suppurativa-69.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/milia-18.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/perioral-dermatitis-1.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/perioral-dermatitis-100.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/perioral-dermatitis-113.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/perioral-dermatitis-119.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/perioral-dermatitis-16.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/perioral-dermatitis-27.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/perioral-dermatitis-35.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/perioral-dermatitis-45.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/perioral-dermatitis-59.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/perioral-dermatitis-85.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/rosacea-10.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/rosacea-118.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/rosacea-59.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/rosacea-79.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/rosacea-9.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/rosacea-nose-16.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/rosacea-nose-18.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/rosacea-nose-20.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/rosacea-nose-30.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/rosacea-nose-34.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/rosacea-nose-40.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Acne and Rosacea Photos/rosacea-nose-66.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/07PerlecheAccutane.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/07RosaceaK02161.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/07SteroidRosGlab.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/Sebaceous-glands-labia-1.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-closed-comedo-35.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-10.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-108.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-111.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-113.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-116.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-129.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-134.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-145.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-15.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-150.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-31.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-42.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-48.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-51.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-57.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-88.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-cystic-91.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-excoriated-13.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-excoriated-20.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-infantile-1.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-infantile-7.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-infantile-8.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-open-comedo-11.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-open-comedo-23.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-open-comedo-39.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-open-comedo-4.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-open-comedo-46.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-open-comedo-64.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-primary-lesion-7.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-pustular-10.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-pustular-14.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-pustular-16.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-pustular-43.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-pustular-45.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-pustular-63.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/acne-pustular-65.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/hidradenitis-suppurativa-102.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/hidradenitis-suppurativa-104.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/hidradenitis-suppurativa-36.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/hidradenitis-suppurativa-4.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/hidradenitis-suppurativa-41.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/hidradenitis-suppurativa-9.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/milia-4.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/minocycline-pigmentation-1.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/minocycline-pigmentation-2.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/minocycline-pigmentation-8.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/perioral-dermatitis-104.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/perioral-dermatitis-13.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/perioral-dermatitis-19.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/perioral-dermatitis-21.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/perioral-dermatitis-39.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/perioral-dermatitis-51.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/perioral-dermatitis-58.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/perioral-dermatitis-94.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-108.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-112.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-21.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-28.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-48.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-5.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-55.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-69.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-71.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-8.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-95.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-nose-1.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-nose-17.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-nose-26.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-nose-3.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-nose-31.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-nose-41.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-nose-46.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-nose-47.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-nose-50.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-nose-55.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-nose-8.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/rosacea-steroid-4.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/train/Acne and Rosacea Photos/sebaceous-glands-upper-lip-1.jpg,Acne and Rosacea Photos,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-cheilitis-sq-cell-lip-46.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-13.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-32.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-35.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-50.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-65.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-face-15.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-face-27.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-hand-18.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-horn-1.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-horn-8.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-face-17.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-face-22.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-face-30.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-face-41.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-92.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lip-23.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lip-33.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-42.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-69.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/bowens-disease-23.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/bowens-disease-36.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/bowens-disease-62.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/bowens-disease-90.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-120.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-27.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-70.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-79.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-8.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/granulation-tissue-12.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/granulation-tissue-8.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/metastasis-22.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-ear-5.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-face-1.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-hand-arm-9.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-lesion-28.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-lesion-3.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-lip-10.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-nose-6.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-cheilitis-sq-cell-lip-23.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-cheilitis-sq-cell-lip-25.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-cheilitis-sq-cell-lip-39.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-cheilitis-sq-cell-lip-43.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-cheilitis-sq-cell-lip-57.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-cheilitis-sq-cell-lip-58.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-cheilitis-sq-cell-lip-5FU.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-cheilitis-sq-cell-lip-8.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-18.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-41.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-5.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-56.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-5FU-8.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-ear-2.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-ear-4.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-ear-5.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-face-20.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-face-38.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-face-46.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-face-55.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-hand-21.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-hand-22.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-hand-23.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-hand-25.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-hand-28.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-horn-7.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-lesion-20.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-lesion-21.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-lesion-3.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-lesion-30.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-lesion-35.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-lesion-6.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-lesion-8.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-nose-5.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/actinic-keratosis-nose-9.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/arsenical-keratoses-16.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/arsenical-keratoses-4.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/arsenical-keratoses-8.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-aldara-4.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-ear-13.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-ear-26.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-ear-27.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-ear-31.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-ear-36.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-face-1.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-face-28.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-leg-1.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-10.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-105.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-114.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-118.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-12.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-121.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-132.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-136.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-137.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-17.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-25.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-31.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-4.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-45.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-47.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-57.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-6.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-65.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-77.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-85.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-90.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-91.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-93.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lesion-98.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lid-15.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lid-37.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lip-18.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lip-20.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lip-3.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-lip-31.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-nose-1.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-nose-16.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-nose-23.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-nose-44.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-nose-54.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-nose-58.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-nose-6.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-nose-66.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-nose-67.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-11.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-18.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-36.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-4.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-43.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-50.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-54.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-72.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-73.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-74.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-75.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-pigmented-9.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-scalp-1.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-scalp-13.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-15.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-17.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-18.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-19.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-26.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-29.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-3.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-4.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-46.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-55.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-59.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-6.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-superficial-63.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-trunk-ext-2.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-carcinoma-trunk-ext-4.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-nevus-syndrome-13.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-nevus-syndrome-14.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-nevus-syndrome-17.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/basal-cell-nevus-syndrome-19.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/bowens-disease-14.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/bowens-disease-4.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/bowens-disease-74.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/bowens-disease-80.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/bowens-disease-93.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-101.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-105.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-11.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-15.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-21.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-52.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/ctcl-66.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/cutaneous-horn-10.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/cutaneous-horn-15.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/cutaneous-horn-19.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/cutaneous-horn-21.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/cutaneous-horn-9.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/dermatofibrosarcoma-3.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/follicular-mucinosis-2.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/granulation-tissue-1.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/granulation-tissue-16.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/granulation-tissue-34.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/granulation-tissue-38.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/leukemia-1.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/leukoplakia-1.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/leukoplakia-7.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/lymphosarcoma-1.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/metastasis-12.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/metastasis-25.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/metastasis-31.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/metastasis-6.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/paget-disease-breast-12.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/paget-disease-breast-3.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-ear-19.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-ear-2.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-ear-6.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-face-3.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-face-5.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-face-6.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-lesion-12.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-lesion-27.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-lip-18.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-lip-25.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-lip-8.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-nose-3.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-nose-4.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-nose-5.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-trunk-1.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/train/Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions/squamous-cell-carcinoma-vulva-1.jpg,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,val
+unbiased_dataset/test/Eczema Photos/03DermatitisArm1.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/03DermatitisLeg.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/03DermatitisLids1.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/Dyshidrosis-31.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/Dyshidrosis-8.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/chapped-fissured-feet-13.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/chapped-fissured-feet-16.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-arms-5.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-asteatotic-22.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-asteatotic-32.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-chronic-39.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-chronic-55.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-face-8.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-fingertips-104.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-fingertips-109.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-fingertips-117.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-fingertips-142.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-fingertips-25.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-fingertips-30.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-fingertips-31.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-fingertips-56.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-fingertips-84.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-foot-23.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-hand-107.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-hand-139.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-hand-152.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-hand-192.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-nummular-120.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-nummular-133.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-nummular-14.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-nummular-140.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-nummular-147.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-subacute-30.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-subacute-39.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-subacute-61.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-subacute-75.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-subacute-83.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/eczema-subacute-84.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/fissure-5.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/keratolysis-exfoliativa-44.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/lichen-simplex-chronicus-132.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/lichen-simplex-chronicus-163.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/lichen-simplex-chronicus-173.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/lichen-simplex-chronicus-179.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/lichen-simplex-chronicus-192.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/lichen-simplex-chronicus-193.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/neurotic-excoriations-20.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/neurotic-excoriations-27.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/neurotic-excoriations-34.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/prurigo-nodularis-44.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/prurigo-nodularis-9.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/stasis-dermatitis-1.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/stasis-dermatitis-105.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/stasis-dermatitis-144.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/stasis-dermatitis-146.jpg,Eczema Photos,val
+unbiased_dataset/test/Eczema Photos/stasis-dermatitis-156.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/03AnalExcoriation051204.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/03Desquamation12341.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/03Eczema0915.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/05hyperkeratosis02010.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/Dyshidrosis-11.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/Dyshidrosis-30.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/Dyshidrosis-32.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/Dyshidrosis-37.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/Dyshidrosis-42.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/Dyshidrosis-45.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/Dyshidrosis-46.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/Dyshidrosis-50.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/Dyshidrosis-51.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/Dyshidrosis-53.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/Dyshidrosis-7.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/chapped-fissured-feet-12.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/chapped-fissured-feet-21.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/chapped-fissured-feet-24.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/chapped-fissured-feet-28.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/desquamation-2.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-acute-14.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-arms-12.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-asteatotic-11.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-asteatotic-21.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-asteatotic-3.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-asteatotic-42.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-asteatotic-46.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-asteatotic-55.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-asteatotic-6.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-chronic-13.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-chronic-28.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-chronic-38.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-chronic-44.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-chronic-47.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-chronic-48.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-chronic-53.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-120.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-125.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-126.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-130.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-132.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-26.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-39.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-45.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-46.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-63.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-69.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-76.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-8.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-86.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-fingertips-9.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-foot-2.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-foot-62.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-foot-93.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-foot-94.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-hand-101.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-hand-110.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-hand-121.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-hand-123.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-hand-126.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-hand-148.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-hand-156.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-hand-166.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-hand-168.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-hand-187.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-hand-99.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-histology-3.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-leg-17.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-leg-9.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-lids-1.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-lids-2.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-104.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-118.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-152.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-161.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-169.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-18.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-181.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-182.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-191.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-196.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-199.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-85.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-92.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-nummular-93.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-10.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-102.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-103.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-108.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-4.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-53.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-58.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-59.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-60.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-64.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-76.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-81.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-82.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-92.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-93.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-subacute-98.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-trunk-generalized-1.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-trunk-generalized-18.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-trunk-generalized-9.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-vulva-3.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/eczema-vulva-7.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/emersion-foot-5.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/factitial-dermatitis-10.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/fissure-3.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/id-reaction-3.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/iododerma-3.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/keratolysis-exfoliativa-11.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/keratolysis-exfoliativa-12.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/keratolysis-exfoliativa-41.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/keratolysis-exfoliativa-43.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/keratolysis-exfoliativa-6.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/lichen-simplex-chronicus-104.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/lichen-simplex-chronicus-110.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/lichen-simplex-chronicus-120.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/lichen-simplex-chronicus-121.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/lichen-simplex-chronicus-127.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/lichen-simplex-chronicus-162.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/lichen-simplex-chronicus-196.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/lichen-simplex-chronicus-83.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/lichen-simplex-chronicus-99.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/neurotic-excoriations-36.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/neurotic-excoriations-46.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/neurotic-excoriations-56.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/neurotic-excoriations-65.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/notalgia-paraesthetica-1.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/pompholyx-22.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/pompholyx-35.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/pompholyx-38.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/prurigo-nodularis-10.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/prurigo-nodularis-11.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/prurigo-nodularis-15.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/prurigo-nodularis-21.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/prurigo-nodularis-29.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/prurigo-nodularis-33.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/prurigo-nodularis-37.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/prurigo-nodularis-54.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-11.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-114.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-117.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-12.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-121.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-123.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-130.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-142.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-15.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-150.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-169.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-188.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-192.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-20.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-26.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-80.jpg,Eczema Photos,val
+unbiased_dataset/train/Eczema Photos/stasis-dermatitis-90.jpg,Eczema Photos,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/alopecia-areata-32.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/alopecia-areata-33.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/alopecia-areata-52.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/alopecia-areata-55.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/alopecia-areata-90.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/beaus-lines-17.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/chronic-paronychia-35.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/chronic-paronychia-53.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/chronic-paronychia-54.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/chronic-paronychia-56.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-14.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-87.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-9.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/eczema-nail-5.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/exostosis-5.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/habit-tic-deformity-12.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/habit-tic-deformity-15.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/habit-tic-deformity-29.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/ingrown-nail-3.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/koilonychia-12.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/lichen-planus-1.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/lichen-planus-113.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/lichen-planus-167.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/lichen-planus-87.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/lichen-planus-89.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/mucous-cyst-22.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/mucous-cyst-45.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/onycholysis-48.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/onycholysis-50.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/pachyonychia-congenita-4.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/pigmented-bands-9.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/pseudomonas-5.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/psoriasis-146.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/psoriasis-23.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/psoriasis-29.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/subungual-hematoma-1.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/subungual-hematoma-8.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/trauma-148.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/test/Nail Fungus and other Nail Disease/trauma-2.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/acute-paronychia-10.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/acute-paronychia-13.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/acute-paronychia-15.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/acute-paronychia-20.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/acute-paronychia-27.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/acute-paronychia-3.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/alopecia-areata-103.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/alopecia-areata-42.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/alopecia-areata-51.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/alopecia-areata-7.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/alopecia-areata-74.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/alopecia-areata-80.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/alopecia-areata-84.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/alopecia-areata-93.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/alopecia-areata-99.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/biting-excoriation-16.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/biting-excoriation-18.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/biting-excoriation-3.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/chronic-paronychia-29.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/chronic-paronychia-30.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/chronic-paronychia-42.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/chronic-paronychia-5.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/chronic-paronychia-55.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/chronic-paronychia-57.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/congenital-anomalies-7.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-104.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-105.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-116.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-123.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-124.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-127.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-149.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-156.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-18.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-35.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-41.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-88.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/distal-subungual-onychomycosis-90.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/dry-nails-6.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/dry-nails-7.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/eczema-nail-12.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/eczema-nail-15.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/eczema-nail-22.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/habit-tic-deformity-21.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/habit-tic-deformity-30.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/habit-tic-deformity-32.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/habit-tic-deformity-39.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/habit-tic-deformity-4.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/habit-tic-deformity-52.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/ingrown-nail-11.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/ingrown-nail-17.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-108.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-116.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-119.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-120.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-123.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-138.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-142.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-148.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-155.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-158.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-166.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-17.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-175.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-183.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-21.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-9.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-93.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/lichen-planus-98.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/median-nail-dystrophy-22.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/median-nail-dystrophy-29.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/median-nail-dystrophy-5.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/median-nail-dystrophy-6.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-10.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-100.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-102.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-29.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-40.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-43.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-46.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-5.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-54.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-55.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-62.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-72.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-77.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-87.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/mucous-cyst-90.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/nail-distal-splitting-12.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/nail-distal-splitting-13.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/nails-chemotherapy.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/normal-variations-2.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/normal-variations-6.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/onychogryphosis-3.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/onychogryphosis-9.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/onycholysis-19.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/onycholysis-28.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/onycholysis-34.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/onycholysis-4.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/onycholysis-56.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/periungual-fibroma-1.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/periungual-warts-13.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/periungual-warts-3.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/periungual-warts-5.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/periungual-warts-6.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/periungual-warts-7.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/pincer-nails-13.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/proximal-subungual-onychomycosis-2.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/pseudomonas-20.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/pseudomonas-26.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/pseudomonas-27.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/pseudomonas-30.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/pseudomonas-7.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/pseudomonas-8.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/psoriasis-1.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/psoriasis-109.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/psoriasis-111.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/psoriasis-117.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/psoriasis-128.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/psoriasis-133.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/psoriasis-135.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/psoriasis-136.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/psoriasis-152.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/psoriasis-30.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/psoriasis-86.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/psoriasis-92.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/ridging-beading-16.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/ridging-beading-18.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/ridging-beading-23.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/ridging-beading-8.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/ridging-beading-9.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/splinter-hemorrhage-7.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/subungual-hematoma-3.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/terry-nails-3.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/trauma-10.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/trauma-147.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/trauma-152.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/trauma-18.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/trauma-30.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/trauma-9.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/twenty-nail-dystrophy-10.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/twenty-nail-dystrophy-12.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/twenty-nail-dystrophy-13.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/twenty-nail-dystrophy-2.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/white-nails-1.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/white-superficial-onychomycosis-7.jpg,Nail Fungus and other Nail Disease,val
+unbiased_dataset/train/Nail Fungus and other Nail Disease/yellow-nails-15.jpg,Nail Fungus and other Nail Disease,val
