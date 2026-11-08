@@ -1,3 +1,9 @@
-streamlit 
-google.generativeai
+streamlit
+flask
+tensorflow
+keras
+numpy
+Pillow
 python-dotenv
+google-generativeai
+openai
