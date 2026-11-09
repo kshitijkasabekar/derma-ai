@@ -1,0 +1,50 @@
+# Non-skin OOD evaluation set
+
+- **Source:** synthetically generated in-repo (not downloaded from the web).
+- **Generator:** `skinai.ood.generate_non_skin_set`
+- **Seed:** `42`
+- **Image size:** `(224, 224)`
+- **Families:** gaussian noise, solid colors, gradients, geometric shapes, text-like bars.
+- **Purpose:** reject clearly non-dermatology inputs before classification / LLM advice.
+
+Files (40):
+- `noise_00.png`
+- `noise_01.png`
+- `noise_02.png`
+- `noise_03.png`
+- `noise_04.png`
+- `noise_05.png`
+- `noise_06.png`
+- `noise_07.png`
+- `solid_00.png`
+- `gradient_00.png`
+- `solid_01.png`
+- `gradient_01.png`
+- `solid_02.png`
+- `gradient_02.png`
+- `solid_03.png`
+- `gradient_03.png`
+- `solid_04.png`
+- `gradient_04.png`
+- `solid_05.png`
+- `gradient_05.png`
+- `solid_06.png`
+- `gradient_06.png`
+- `solid_07.png`
+- `gradient_07.png`
+- `shapes_00.png`
+- `shapes_01.png`
+- `shapes_02.png`
+- `shapes_03.png`
+- `shapes_04.png`
+- `shapes_05.png`
+- `shapes_06.png`
+- `shapes_07.png`
+- `textbars_00.png`
+- `textbars_01.png`
+- `textbars_02.png`
+- `textbars_03.png`
+- `textbars_04.png`
+- `textbars_05.png`
+- `textbars_06.png`
+- `textbars_07.png`
