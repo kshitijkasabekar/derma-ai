@@ -1,0 +1,46 @@
+# Optional: retrain SGD variant on the Phase-0 leakage-free split.
+experiment_name: vgg16_sgd
+seed: 42
+framework: keras
+backbone: vgg16
+pretrained: true
+freeze_backbone: true
+dense_units: 512
+dropout: 0.5
+image_size: [224, 224]
+batch_size: 32
+epochs: 80
+splits_dir: data/splits
+output_dir: artifacts/vgg16_sgd
+
+optimizer:
+  name: sgd
+  lr: 0.01
+  momentum: 0.0
+
+lr_schedule:
+  name: reduce_on_plateau
+  factor: 0.5
+  patience: 5
+  min_lr: 1.0e-6
+
+loss:
+  label_smoothing: 0.0
+  class_weights: true
+
+augmentation:
+  zoom: 0.2
+  horizontal_flip: true
+  vertical_flip: true
+  rotation: 90
+  brightness: [0.5, 1.5]
+
+early_stopping:
+  enabled: true
+  monitor: val_macro_f1
+  patience: 15
+
+tracking:
+  mlflow: true
+  mlflow_uri: mlruns
+  wandb: false

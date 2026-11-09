@@ -1,0 +1,54 @@
+# CPU / Colab sanity check — NOT for reported metrics.
+# Runs 1 head epoch + 1 unfreeze epoch on EfficientNet-B0.
+experiment_name: smoke_test
+seed: 42
+framework: torch
+backbone: efficientnet_b0
+pretrained: true
+drop_rate: 0.2
+image_size: [224, 224]
+batch_size: 8
+num_workers: 0
+epochs: 2
+splits_dir: data/splits
+output_dir: artifacts/smoke_test
+
+staged_finetune:
+  enabled: true
+  head_epochs: 1
+  unfreeze_epochs: 1
+  unfreeze_blocks: 1
+  backbone_lr_mult: 0.1
+
+optimizer:
+  name: adamw
+  lr: 0.001
+  weight_decay: 0.01
+
+lr_schedule:
+  name: none
+
+loss:
+  label_smoothing: 0.1
+  class_weights: true
+
+augmentation:
+  horizontal_flip: true
+  vertical_flip: false
+  rotation: 15
+  color_jitter:
+    brightness: 0.1
+    contrast: 0.1
+    saturation: 0.05
+    hue: 0.0
+  randaugment:
+    num_ops: 1
+    magnitude: 5
+
+early_stopping:
+  enabled: false
+  patience: 2
+
+tracking:
+  mlflow: false
+  wandb: false

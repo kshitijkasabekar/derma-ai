@@ -1,0 +1,56 @@
+experiment_name: efficientnet_b0
+seed: 42
+framework: torch
+backbone: efficientnet_b0
+pretrained: true
+drop_rate: 0.2
+image_size: [224, 224]
+batch_size: 32
+num_workers: 2
+epochs: 30
+splits_dir: data/splits
+output_dir: artifacts/efficientnet_b0
+
+staged_finetune:
+  enabled: true
+  head_epochs: 5
+  unfreeze_epochs: 25
+  unfreeze_blocks: 2
+  backbone_lr_mult: 0.1
+
+optimizer:
+  name: adamw
+  lr: 0.001
+  weight_decay: 0.01
+
+lr_schedule:
+  name: cosine
+  min_lr: 1.0e-6
+
+loss:
+  label_smoothing: 0.1
+  class_weights: true
+  balanced_sampler: false
+
+augmentation:
+  horizontal_flip: true
+  vertical_flip: true
+  rotation: 30
+  color_jitter:
+    brightness: 0.2
+    contrast: 0.2
+    saturation: 0.1
+    hue: 0.02
+  randaugment:
+    num_ops: 2
+    magnitude: 7
+
+early_stopping:
+  enabled: true
+  monitor: val_macro_f1
+  patience: 10
+
+tracking:
+  mlflow: true
+  mlflow_uri: mlruns
+  wandb: false
