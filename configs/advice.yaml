@@ -1,0 +1,15 @@
+provider: gemini  # gemini | openai | static
+gemini_model: gemini-flash-lite-latest
+openai_model: gpt-4o-mini
+top_k: 4
+index_dir: artifacts/advice_index
+knowledge_base_dir: knowledge_base/documents
+
+# Faithfulness judge (LLM-as-judge)
+judge:
+  provider: gemini
+  model: gemini-flash-lite-latest
+  rubric_version: "faithfulness_v1"
+  notes: >
+    Judge model limitations: may hallucinate support judgments; not a clinical
+    validator; use only for engineering regression checks on this demo KB.
