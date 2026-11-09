@@ -3,6 +3,13 @@
 unbiased_dataset/
 *.jpg
 *.h5
+*.pt
+*.keras
+
+# Training outputs
+artifacts/
+mlruns/
+wandb/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
