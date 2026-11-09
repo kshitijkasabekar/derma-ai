@@ -1,0 +1,441 @@
+{
+  "rubric_version": "faithfulness_v1",
+  "provider": "gemini",
+  "judge": "gemini",
+  "n_cases": 4,
+  "n_scored_cases": 4,
+  "mean_supported_fraction": 1.0,
+  "timestamp_utc": "2026-11-09T11:44:01.429611+00:00",
+  "limitations": [
+    "LLM-as-judge can hallucinate support judgments and is not a clinical validator.",
+    "Judge uses the same provider family as configured; results are engineering checks only.",
+    "KB contains short excerpts, not full source pages."
+  ],
+  "cases": [
+    {
+      "case_id": "acne_rosacea",
+      "predicted_class": "Acne and Rosacea Photos",
+      "advice_text": "Based on the provided references, here is educational information regarding the retrieved category:\n\n**Self-Care Points**\n* Acne is a common skin condition that frequently affects the face, chest, and back, causing blackheads, whiteheads, and pimples [3]. \n* Many individuals are able to improve acne by utilizing gentle skin care practices and over-the-counter products [2].\n* Rosacea is a long-term condition mainly impacting the face, with symptoms that can include flushing, redness, visible blood vessels, and spots [4].\n\n**When to Seek Care**\n* Persistent or severe acne should be evaluated by a dermatologist [2].\n* You should see a general practitioner (GP) if you believe you have rosacea, and a dermatologist may be required for ongoing care [1].\n\nDisclaimer: This is educational information only and not a medical diagnosis or treatment plan. See a qualified clinician for personal advice.",
+      "used_fallback": false,
+      "fallback_reason": null,
+      "citations": [
+        {
+          "n": 1,
+          "title": "Rosacea",
+          "organization": "NHS",
+          "url": "https://www.nhs.uk/conditions/rosacea/",
+          "retrieved_date": "2026-11-09",
+          "score": 0.18721361458301544
+        },
+        {
+          "n": 2,
+          "title": "Acne: Overview",
+          "organization": "American Academy of Dermatology",
+          "url": "https://www.aad.org/public/diseases/acne/acne-like",
+          "retrieved_date": "2026-11-09",
+          "score": 0.18400561809539795
+        },
+        {
+          "n": 3,
+          "title": "Acne: Overview",
+          "organization": "American Academy of Dermatology",
+          "url": "https://www.aad.org/public/diseases/acne/acne-like",
+          "retrieved_date": "2026-11-09",
+          "score": 0.07180477678775787
+        },
+        {
+          "n": 4,
+          "title": "Rosacea",
+          "organization": "NHS",
+          "url": "https://www.nhs.uk/conditions/rosacea/",
+          "retrieved_date": "2026-11-09",
+          "score": 0.06869910657405853
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": 1,
+          "claim": "Based on the provided references, here is educational information regarding the retrieved category:",
+          "supported": true,
+          "reason": "Introductory framing statement.",
+          "parse_error": false
+        },
+        {
+          "claim_id": 2,
+          "claim": "Self-Care Points",
+          "supported": true,
+          "reason": "Section header for self-care points.",
+          "parse_error": false
+        },
+        {
+          "claim_id": 3,
+          "claim": "Acne is a common skin condition that frequently affects the face, chest, and back, causing blackheads, whiteheads, and pimples [3].",
+          "supported": true,
+          "reason": "Directly supported by excerpt [3].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 4,
+          "claim": "Many individuals are able to improve acne by utilizing gentle skin care practices and over-the-counter products [2].",
+          "supported": true,
+          "reason": "Directly supported by excerpt [2].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 5,
+          "claim": "Rosacea is a long-term condition mainly impacting the face, with symptoms that can include flushing, redness, visible blood vessels, and spots [4].",
+          "supported": true,
+          "reason": "Directly supported by excerpt [4].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 6,
+          "claim": "When to Seek Care",
+          "supported": true,
+          "reason": "Section header for seeking care.",
+          "parse_error": false
+        },
+        {
+          "claim_id": 7,
+          "claim": "Persistent or severe acne should be evaluated by a dermatologist [2].",
+          "supported": true,
+          "reason": "Directly supported by excerpt [2].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 8,
+          "claim": "You should see a general practitioner (GP) if you believe you have rosacea, and a dermatologist may be required for ongoing care [1].",
+          "supported": true,
+          "reason": "Directly supported by excerpt [1].",
+          "parse_error": false
+        }
+      ],
+      "supported_fraction": 1.0,
+      "error": null
+    },
+    {
+      "case_id": "malignant",
+      "predicted_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "advice_text": "Based on the provided references, here is educational information regarding the retrieved category:\n\n* **Understanding the Growth:** Basal cell carcinoma is the most common type of skin cancer [2]. It frequently presents as a pearly, pink, or flesh-colored growth that may feature visible blood vessels [2]. While it rarely spreads to other parts of the body, leaving it untreated allows it to grow and damage nearby tissue [1].\n* **Self-Care and Safety:** You should not attempt to self-treat a suspected skin cancer [4]. \n* **When to Seek Care:** Only a clinician can diagnose skin cancer [3]. It is important to seek an urgent assessment for any lesions that are changing, bleeding, or failing to heal [3]. You should see a board-certified dermatologist for a proper diagnosis and treatment options [4].\n\nDisclaimer: This is educational information only and not a medical diagnosis or treatment plan. See a qualified clinician for personal advice.",
+      "used_fallback": false,
+      "fallback_reason": null,
+      "citations": [
+        {
+          "n": 1,
+          "title": "Basal cell carcinoma: overview",
+          "organization": "American Academy of Dermatology",
+          "url": "https://www.aad.org/public/diseases/skin-cancer/basal-cell-carcinoma",
+          "retrieved_date": "2026-11-09",
+          "score": 0.28044503927230835
+        },
+        {
+          "n": 2,
+          "title": "Basal cell carcinoma: overview",
+          "organization": "American Academy of Dermatology",
+          "url": "https://www.aad.org/public/diseases/skin-cancer/basal-cell-carcinoma",
+          "retrieved_date": "2026-11-09",
+          "score": 0.2541361451148987
+        },
+        {
+          "n": 3,
+          "title": "Skin cancer (non-melanoma)",
+          "organization": "NHS",
+          "url": "https://www.nhs.uk/conditions/non-melanoma-skin-cancer/",
+          "retrieved_date": "2026-11-09",
+          "score": 0.14197753369808197
+        },
+        {
+          "n": 4,
+          "title": "Basal cell carcinoma: overview",
+          "organization": "American Academy of Dermatology",
+          "url": "https://www.aad.org/public/diseases/skin-cancer/basal-cell-carcinoma",
+          "retrieved_date": "2026-11-09",
+          "score": 0.1318163275718689
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": 1,
+          "claim": "Based on the provided references, here is educational information regarding the retrieved category:",
+          "supported": true,
+          "reason": "Introductory framing statement.",
+          "parse_error": false
+        },
+        {
+          "claim_id": 2,
+          "claim": "Understanding the Growth:** Basal cell carcinoma is the most common type of skin cancer [2].",
+          "supported": true,
+          "reason": "Directly supported by excerpt [2].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 3,
+          "claim": "It frequently presents as a pearly, pink, or flesh-colored growth that may feature visible blood vessels [2].",
+          "supported": true,
+          "reason": "Directly supported by excerpt [2].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 4,
+          "claim": "While it rarely spreads to other parts of the body, leaving it untreated allows it to grow and damage nearby tissue [1].",
+          "supported": true,
+          "reason": "Directly supported by excerpt [1].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 5,
+          "claim": "Self-Care and Safety:** You should not attempt to self-treat a suspected skin cancer [4].",
+          "supported": true,
+          "reason": "Directly supported by excerpt [4].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 6,
+          "claim": "When to Seek Care:** Only a clinician can diagnose skin cancer [3].",
+          "supported": true,
+          "reason": "Directly supported by excerpt [3].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 7,
+          "claim": "It is important to seek an urgent assessment for any lesions that are changing, bleeding, or failing to heal [3].",
+          "supported": true,
+          "reason": "Directly supported by excerpt [3].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 8,
+          "claim": "You should see a board-certified dermatologist for a proper diagnosis and treatment options [4].",
+          "supported": true,
+          "reason": "Directly supported by excerpt [4].",
+          "parse_error": false
+        }
+      ],
+      "supported_fraction": 1.0,
+      "error": null
+    },
+    {
+      "case_id": "eczema",
+      "predicted_class": "Eczema Photos",
+      "advice_text": "Based on the provided information, here are educational points regarding eczema:\n\n**General Information**\n* Eczema causes the skin to become itchy, dry, cracked, and sore [4]. It is common in children, but it can happen at any age [4].\n* Eczema is not contagious [2]. \n* Flares can be triggered by stress, dry air, irritants, allergens, or infections [2].\n\n**When to Seek Care**\n* A dermatologist can help confirm the type of eczema and recommend a care plan [1].\n* See a general practitioner (GP) if your eczema is severe, is not improving with emollients, or shows signs of infection like oozing or fever [3].\n\nDisclaimer: This is educational information only and not a medical diagnosis or treatment plan. See a qualified clinician for personal advice.",
+      "used_fallback": false,
+      "fallback_reason": null,
+      "citations": [
+        {
+          "n": 1,
+          "title": "Eczema types and overview",
+          "organization": "American Academy of Dermatology",
+          "url": "https://www.aad.org/public/diseases/eczema",
+          "retrieved_date": "2026-11-09",
+          "score": 0.15859515964984894
+        },
+        {
+          "n": 2,
+          "title": "Eczema types and overview",
+          "organization": "American Academy of Dermatology",
+          "url": "https://www.aad.org/public/diseases/eczema",
+          "retrieved_date": "2026-11-09",
+          "score": 0.06280768662691116
+        },
+        {
+          "n": 3,
+          "title": "Atopic eczema",
+          "organization": "NHS",
+          "url": "https://www.nhs.uk/conditions/atopic-eczema/",
+          "retrieved_date": "2026-11-09",
+          "score": 0.06257934123277664
+        },
+        {
+          "n": 4,
+          "title": "Atopic eczema",
+          "organization": "NHS",
+          "url": "https://www.nhs.uk/conditions/atopic-eczema/",
+          "retrieved_date": "2026-11-09",
+          "score": 0.05930882692337036
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": 1,
+          "claim": "Based on the provided information, here are educational points regarding eczema:",
+          "supported": true,
+          "reason": "Introductory framing, permissible.",
+          "parse_error": false
+        },
+        {
+          "claim_id": 2,
+          "claim": "General Information",
+          "supported": true,
+          "reason": "Section heading, permissible.",
+          "parse_error": false
+        },
+        {
+          "claim_id": 3,
+          "claim": "Eczema causes the skin to become itchy, dry, cracked, and sore [4].",
+          "supported": true,
+          "reason": "Directly supported by CONTEXT [4].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 4,
+          "claim": "It is common in children, but it can happen at any age [4].",
+          "supported": true,
+          "reason": "Directly supported by CONTEXT [4].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 5,
+          "claim": "Eczema is not contagious [2].",
+          "supported": true,
+          "reason": "Directly supported by CONTEXT [2].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 6,
+          "claim": "Flares can be triggered by stress, dry air, irritants, allergens, or infections [2].",
+          "supported": true,
+          "reason": "Directly supported by CONTEXT [2].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 7,
+          "claim": "When to Seek Care",
+          "supported": true,
+          "reason": "Section heading, permissible.",
+          "parse_error": false
+        },
+        {
+          "claim_id": 8,
+          "claim": "A dermatologist can help confirm the type of eczema and recommend a care plan [1].",
+          "supported": true,
+          "reason": "Directly supported by CONTEXT [1].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 9,
+          "claim": "See a general practitioner (GP) if your eczema is severe, is not improving with emollients, or shows signs of infection like oozing or fever [3].",
+          "supported": true,
+          "reason": "Directly supported by CONTEXT [3].",
+          "parse_error": false
+        }
+      ],
+      "supported_fraction": 1.0,
+      "error": null
+    },
+    {
+      "case_id": "nail",
+      "predicted_class": "Nail Fungus and other Nail Disease",
+      "advice_text": "Based on the provided information, here are educational points regarding nail conditions:\n\n**What to look for:**\n* Nail fungus and fungal nail infections are common [1, 2]. They can cause nails to become thick, discolored, brittle, or crumbly [1, 2]. \n* Toenails are affected more often than fingernails [1].\n\n**Self-care and treatment considerations:**\n* Over-the-counter remedies may not clear fungal nail infections [3]. \n* A dermatologist can confirm the diagnosis and discuss treatment options [3].\n\n**When to seek medical care:**\n* Seek medical care if a nail problem does not improve, or if it is associated with pain, swelling, or drainage [4].\n\nDisclaimer: This is educational information only and not a medical diagnosis or treatment plan. See a qualified clinician for personal advice.",
+      "used_fallback": false,
+      "fallback_reason": null,
+      "citations": [
+        {
+          "n": 1,
+          "title": "Nail fungus: overview",
+          "organization": "American Academy of Dermatology",
+          "url": "https://www.aad.org/public/diseases/a-z/nail-fungus-overview",
+          "retrieved_date": "2026-11-09",
+          "score": 0.26016169786453247
+        },
+        {
+          "n": 2,
+          "title": "Fungal nail infection",
+          "organization": "NHS",
+          "url": "https://www.nhs.uk/conditions/fungal-nail-infection/",
+          "retrieved_date": "2026-11-09",
+          "score": 0.18887510895729065
+        },
+        {
+          "n": 3,
+          "title": "Nail fungus: overview",
+          "organization": "American Academy of Dermatology",
+          "url": "https://www.aad.org/public/diseases/a-z/nail-fungus-overview",
+          "retrieved_date": "2026-11-09",
+          "score": 0.14569973945617676
+        },
+        {
+          "n": 4,
+          "title": "Nail care tips",
+          "organization": "American Academy of Dermatology",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets",
+          "retrieved_date": "2026-11-09",
+          "score": 0.12739862501621246
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": 1,
+          "claim": "Based on the provided information, here are educational points regarding nail conditions:",
+          "supported": true,
+          "reason": "Introductory framing statement supported by context.",
+          "parse_error": false
+        },
+        {
+          "claim_id": 2,
+          "claim": "What to look for:",
+          "supported": true,
+          "reason": "Section header supported by context structure.",
+          "parse_error": false
+        },
+        {
+          "claim_id": 3,
+          "claim": "Nail fungus and fungal nail infections are common [1, 2].",
+          "supported": true,
+          "reason": "Supported by excerpts [1] and [2].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 4,
+          "claim": "They can cause nails to become thick, discolored, brittle, or crumbly [1, 2].",
+          "supported": true,
+          "reason": "Supported by excerpts [1] and [2].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 5,
+          "claim": "Toenails are affected more often than fingernails [1].",
+          "supported": true,
+          "reason": "Supported by excerpt [1].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 6,
+          "claim": "Self-care and treatment considerations:",
+          "supported": true,
+          "reason": "Section header supported by context content.",
+          "parse_error": false
+        },
+        {
+          "claim_id": 7,
+          "claim": "Over-the-counter remedies may not clear fungal nail infections [3].",
+          "supported": true,
+          "reason": "Supported by excerpt [3].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 8,
+          "claim": "A dermatologist can confirm the diagnosis and discuss treatment options [3].",
+          "supported": true,
+          "reason": "Supported by excerpt [3].",
+          "parse_error": false
+        },
+        {
+          "claim_id": 9,
+          "claim": "When to seek medical care:",
+          "supported": true,
+          "reason": "Section header supported by context content.",
+          "parse_error": false
+        },
+        {
+          "claim_id": 10,
+          "claim": "Seek medical care if a nail problem does not improve, or if it is associated with pain, swelling, or drainage [4].",
+          "supported": true,
+          "reason": "Supported by excerpt [4].",
+          "parse_error": false
+        }
+      ],
+      "supported_fraction": 1.0,
+      "error": null
+    }
+  ]
+}
