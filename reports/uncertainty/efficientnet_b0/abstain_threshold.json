@@ -1,0 +1,9 @@
+{
+  "threshold": 0.7197382468557452,
+  "coverage": 0.7197278911564626,
+  "accuracy_accepted": 0.9130434782608695,
+  "reason": "max_threshold with coverage>=0.7 and acc>=0.85",
+  "model_name": "efficientnet_b0",
+  "fit_split": "val",
+  "temperature": 0.9482243845305146
+}

@@ -1,0 +1,32 @@
+{
+  "model_name": "vgg16",
+  "temperature": 1.1890574856959777,
+  "ece_before": 0.030056856866174254,
+  "ece_after": 0.04598822370287972,
+  "abstain": {
+    "threshold": 0.5551456304805761,
+    "coverage": 0.7197278911564626,
+    "accuracy_accepted": 0.8714555765595463,
+    "reason": "max_threshold with coverage>=0.7 and acc>=0.85"
+  },
+  "test_selective": {
+    "threshold": 0.5551456304805761,
+    "coverage": 0.7278911564625851,
+    "accuracy_accepted": 0.8878504672897196,
+    "accuracy_full": 0.7700680272108843,
+    "n_accepted": 535,
+    "n_total": 735
+  },
+  "ood": {
+    "threshold": -1.400964349079091,
+    "test_id_reject_rate": 0.07755102040816327,
+    "ood_detect_rate": 0.4,
+    "energy_id_val_mean": -3.7779219186024777,
+    "energy_ood_mean": -1.6688409055256759,
+    "energy_id_test_mean": -3.820338602645928,
+    "n_ood": 40,
+    "n_test": 735
+  },
+  "policy_dir": "artifacts/uncertainty/vgg16",
+  "report_dir": "reports/uncertainty/vgg16"
+}

@@ -1,0 +1,11 @@
+{
+  "method": "energy",
+  "threshold": -0.7470545409440777,
+  "target_id_keep_rate": 0.95,
+  "id_reject_rate": 0.050340136054421766,
+  "ood_detect_rate": 0.0,
+  "n_id": 735,
+  "n_ood": 40,
+  "model_name": "efficientnet_b0",
+  "ood_set": "data/ood_non_skin"
+}

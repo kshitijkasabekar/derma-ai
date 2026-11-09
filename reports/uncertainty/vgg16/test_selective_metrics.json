@@ -1,0 +1,8 @@
+{
+  "threshold": 0.5551456304805761,
+  "coverage": 0.7278911564625851,
+  "accuracy_accepted": 0.8878504672897196,
+  "accuracy_full": 0.7700680272108843,
+  "n_accepted": 535,
+  "n_total": 735
+}

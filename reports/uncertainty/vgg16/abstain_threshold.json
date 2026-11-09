@@ -1,0 +1,9 @@
+{
+  "threshold": 0.5551456304805761,
+  "coverage": 0.7197278911564626,
+  "accuracy_accepted": 0.8714555765595463,
+  "reason": "max_threshold with coverage>=0.7 and acc>=0.85",
+  "model_name": "vgg16",
+  "fit_split": "val",
+  "temperature": 1.1890574856959777
+}

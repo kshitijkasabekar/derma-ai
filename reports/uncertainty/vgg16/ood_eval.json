@@ -1,0 +1,10 @@
+{
+  "threshold": -1.400964349079091,
+  "test_id_reject_rate": 0.07755102040816327,
+  "ood_detect_rate": 0.4,
+  "energy_id_val_mean": -3.7779219186024777,
+  "energy_ood_mean": -1.6688409055256759,
+  "energy_id_test_mean": -3.820338602645928,
+  "n_ood": 40,
+  "n_test": 735
+}
