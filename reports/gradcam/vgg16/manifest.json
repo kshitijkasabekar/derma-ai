@@ -1,0 +1,142 @@
+{
+  "model_name": "vgg16",
+  "method": "gradcam",
+  "split": "val",
+  "low_conf_threshold": 0.55,
+  "n_scanned": 400,
+  "n_gallery": 12,
+  "items": [
+    {
+      "index": 15,
+      "bucket": "correct",
+      "true_class": "Acne and Rosacea Photos",
+      "true_short": "acne_rosacea",
+      "pred_class": "Acne and Rosacea Photos",
+      "pred_short": "acne_rosacea",
+      "confidence": 0.9997950196266174,
+      "path": "C:\\Users\\Kshitij\\Desktop\\All Projects\\SkinAI\\unbiased_dataset\\train\\Acne and Rosacea Photos\\acne-primary-lesion-7.jpg",
+      "file": "reports/gradcam/vgg16/acne_rosacea__correct__pred-acne_rosacea__conf-1.00.png"
+    },
+    {
+      "index": 16,
+      "bucket": "incorrect",
+      "true_class": "Acne and Rosacea Photos",
+      "true_short": "acne_rosacea",
+      "pred_class": "Eczema Photos",
+      "pred_short": "eczema",
+      "confidence": 0.314079225063324,
+      "path": "C:\\Users\\Kshitij\\Desktop\\All Projects\\SkinAI\\unbiased_dataset\\train\\Acne and Rosacea Photos\\acne-open-comedo-11.jpg",
+      "file": "reports/gradcam/vgg16/acne_rosacea__incorrect__pred-eczema__conf-0.31.png"
+    },
+    {
+      "index": 16,
+      "bucket": "low_confidence",
+      "true_class": "Acne and Rosacea Photos",
+      "true_short": "acne_rosacea",
+      "pred_class": "Eczema Photos",
+      "pred_short": "eczema",
+      "confidence": 0.314079225063324,
+      "path": "C:\\Users\\Kshitij\\Desktop\\All Projects\\SkinAI\\unbiased_dataset\\train\\Acne and Rosacea Photos\\acne-open-comedo-11.jpg",
+      "file": "reports/gradcam/vgg16/acne_rosacea__low_confidence__pred-eczema__conf-0.31.png"
+    },
+    {
+      "index": 149,
+      "bucket": "correct",
+      "true_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "true_short": "malignant",
+      "pred_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "pred_short": "malignant",
+      "confidence": 0.9977013468742371,
+      "path": "C:\\Users\\Kshitij\\Desktop\\All Projects\\SkinAI\\unbiased_dataset\\train\\Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions\\basal-cell-carcinoma-pigmented-18.jpg",
+      "file": "reports/gradcam/vgg16/malignant__correct__pred-malignant__conf-1.00.png"
+    },
+    {
+      "index": 207,
+      "bucket": "incorrect",
+      "true_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "true_short": "malignant",
+      "pred_class": "Acne and Rosacea Photos",
+      "pred_short": "acne_rosacea",
+      "confidence": 0.35334691405296326,
+      "path": "C:\\Users\\Kshitij\\Desktop\\All Projects\\SkinAI\\unbiased_dataset\\train\\Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions\\actinic-keratosis-ear-5.jpg",
+      "file": "reports/gradcam/vgg16/malignant__incorrect__pred-acne_rosacea__conf-0.35.png"
+    },
+    {
+      "index": 279,
+      "bucket": "low_confidence",
+      "true_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "true_short": "malignant",
+      "pred_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+      "pred_short": "malignant",
+      "confidence": 0.34708932042121887,
+      "path": "C:\\Users\\Kshitij\\Desktop\\All Projects\\SkinAI\\unbiased_dataset\\train\\Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions\\basal-cell-carcinoma-nose-58.jpg",
+      "file": "reports/gradcam/vgg16/malignant__low_confidence__pred-malignant__conf-0.35.png"
+    },
+    {
+      "index": 352,
+      "bucket": "correct",
+      "true_class": "Eczema Photos",
+      "true_short": "eczema",
+      "pred_class": "Eczema Photos",
+      "pred_short": "eczema",
+      "confidence": 0.9962731599807739,
+      "path": "C:\\Users\\Kshitij\\Desktop\\All Projects\\SkinAI\\unbiased_dataset\\train\\Eczema Photos\\Dyshidrosis-42.jpg",
+      "file": "reports/gradcam/vgg16/eczema__correct__pred-eczema__conf-1.00.png"
+    },
+    {
+      "index": 110,
+      "bucket": "incorrect",
+      "true_class": "Eczema Photos",
+      "true_short": "eczema",
+      "pred_class": "Nail Fungus and other Nail Disease",
+      "pred_short": "nail",
+      "confidence": 0.32569658756256104,
+      "path": "C:\\Users\\Kshitij\\Desktop\\All Projects\\SkinAI\\unbiased_dataset\\test\\Eczema Photos\\eczema-subacute-30.jpg",
+      "file": "reports/gradcam/vgg16/eczema__incorrect__pred-nail__conf-0.33.png"
+    },
+    {
+      "index": 110,
+      "bucket": "low_confidence",
+      "true_class": "Eczema Photos",
+      "true_short": "eczema",
+      "pred_class": "Nail Fungus and other Nail Disease",
+      "pred_short": "nail",
+      "confidence": 0.32569658756256104,
+      "path": "C:\\Users\\Kshitij\\Desktop\\All Projects\\SkinAI\\unbiased_dataset\\test\\Eczema Photos\\eczema-subacute-30.jpg",
+      "file": "reports/gradcam/vgg16/eczema__low_confidence__pred-nail__conf-0.33.png"
+    },
+    {
+      "index": 13,
+      "bucket": "correct",
+      "true_class": "Nail Fungus and other Nail Disease",
+      "true_short": "nail",
+      "pred_class": "Nail Fungus and other Nail Disease",
+      "pred_short": "nail",
+      "confidence": 0.9999998807907104,
+      "path": "C:\\Users\\Kshitij\\Desktop\\All Projects\\SkinAI\\unbiased_dataset\\train\\Nail Fungus and other Nail Disease\\pseudomonas-8.jpg",
+      "file": "reports/gradcam/vgg16/nail__correct__pred-nail__conf-1.00.png"
+    },
+    {
+      "index": 99,
+      "bucket": "incorrect",
+      "true_class": "Nail Fungus and other Nail Disease",
+      "true_short": "nail",
+      "pred_class": "Acne and Rosacea Photos",
+      "pred_short": "acne_rosacea",
+      "confidence": 0.3678041994571686,
+      "path": "C:\\Users\\Kshitij\\Desktop\\All Projects\\SkinAI\\unbiased_dataset\\train\\Nail Fungus and other Nail Disease\\lichen-planus-119.jpg",
+      "file": "reports/gradcam/vgg16/nail__incorrect__pred-acne_rosacea__conf-0.37.png"
+    },
+    {
+      "index": 226,
+      "bucket": "low_confidence",
+      "true_class": "Nail Fungus and other Nail Disease",
+      "true_short": "nail",
+      "pred_class": "Nail Fungus and other Nail Disease",
+      "pred_short": "nail",
+      "confidence": 0.34826651215553284,
+      "path": "C:\\Users\\Kshitij\\Desktop\\All Projects\\SkinAI\\unbiased_dataset\\train\\Nail Fungus and other Nail Disease\\lichen-planus-17.jpg",
+      "file": "reports/gradcam/vgg16/nail__low_confidence__pred-nail__conf-0.35.png"
+    }
+  ]
+}
