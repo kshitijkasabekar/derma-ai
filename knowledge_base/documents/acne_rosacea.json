@@ -1,0 +1,42 @@
+{
+  "class_key": "acne_rosacea",
+  "class_name": "Acne and Rosacea Photos",
+  "documents": [
+    {
+      "doc_id": "aad_acne_overview",
+      "title": "Acne: Overview",
+      "organization": "American Academy of Dermatology",
+      "url": "https://www.aad.org/public/diseases/acne/acne-like",
+      "retrieved_date": "2026-11-09",
+      "excerpts": [
+        "Acne is a common skin condition that causes pimples, blackheads, and whiteheads. It often appears on the face, chest, and back.",
+        "Many people can improve acne with gentle skin care and over-the-counter products, but persistent or severe acne should be evaluated by a dermatologist.",
+        "A dermatologist can help choose a treatment plan that fits your skin and medical history."
+      ]
+    },
+    {
+      "doc_id": "aad_acne_selfcare",
+      "title": "Acne: tips for managing",
+      "organization": "American Academy of Dermatology",
+      "url": "https://www.aad.org/public/diseases/acne/diy",
+      "retrieved_date": "2026-11-09",
+      "excerpts": [
+        "Wash the affected skin gently twice daily and after sweating. Avoid scrubbing, which can irritate skin and worsen acne.",
+        "Use oil-free and non-comedogenic moisturizers and cosmetics when possible.",
+        "Do not pick or squeeze pimples; this can increase inflammation and scarring risk."
+      ]
+    },
+    {
+      "doc_id": "nhs_rosacea",
+      "title": "Rosacea",
+      "organization": "NHS",
+      "url": "https://www.nhs.uk/conditions/rosacea/",
+      "retrieved_date": "2026-11-09",
+      "excerpts": [
+        "Rosacea is a long-term skin condition that mainly affects the face. Symptoms can include redness, flushing, visible blood vessels, and spots.",
+        "Triggers can include sunlight, stress, alcohol, spicy foods, and extreme temperatures; keeping a trigger diary may help.",
+        "See a GP if you think you have rosacea. A dermatologist may be needed for ongoing care."
+      ]
+    }
+  ]
+}

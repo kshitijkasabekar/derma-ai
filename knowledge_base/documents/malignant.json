@@ -1,0 +1,42 @@
+{
+  "class_key": "malignant",
+  "class_name": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+  "documents": [
+    {
+      "doc_id": "aad_ak",
+      "title": "Actinic keratosis: overview",
+      "organization": "American Academy of Dermatology",
+      "url": "https://www.aad.org/public/diseases/skin-cancer/actinic-keratosis-overview",
+      "retrieved_date": "2026-11-09",
+      "excerpts": [
+        "Actinic keratoses are rough, scaly patches caused by years of sun exposure. They are considered precancerous.",
+        "A dermatologist should evaluate suspicious spots. Early treatment can reduce the chance that a lesion progresses.",
+        "Daily sun protection, including shade and broad-spectrum sunscreen, is an important part of prevention and aftercare discussions with clinicians."
+      ]
+    },
+    {
+      "doc_id": "aad_bcc",
+      "title": "Basal cell carcinoma: overview",
+      "organization": "American Academy of Dermatology",
+      "url": "https://www.aad.org/public/diseases/skin-cancer/basal-cell-carcinoma",
+      "retrieved_date": "2026-11-09",
+      "excerpts": [
+        "Basal cell carcinoma is the most common type of skin cancer. It often appears as a pearly, pink, or flesh-colored growth, sometimes with visible blood vessels.",
+        "Basal cell carcinoma rarely spreads to other parts of the body, but it can grow and damage nearby tissue if untreated.",
+        "See a board-certified dermatologist for diagnosis and treatment options. Do not try to self-treat a suspected skin cancer."
+      ]
+    },
+    {
+      "doc_id": "nhs_skin_cancer",
+      "title": "Skin cancer (non-melanoma)",
+      "organization": "NHS",
+      "url": "https://www.nhs.uk/conditions/non-melanoma-skin-cancer/",
+      "retrieved_date": "2026-11-09",
+      "excerpts": [
+        "See a GP if you notice a change in a mole or patch of skin, a new growth, or a sore that does not heal.",
+        "Non-melanoma skin cancers are often related to ultraviolet light from the sun or sunbeds.",
+        "Only a clinician can diagnose skin cancer. Urgent assessment is important for changing, bleeding, or non-healing lesions."
+      ]
+    }
+  ]
+}

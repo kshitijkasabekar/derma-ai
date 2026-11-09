@@ -1,0 +1,42 @@
+{
+  "class_key": "nail",
+  "class_name": "Nail Fungus and other Nail Disease",
+  "documents": [
+    {
+      "doc_id": "aad_nail_fungus",
+      "title": "Nail fungus: overview",
+      "organization": "American Academy of Dermatology",
+      "url": "https://www.aad.org/public/diseases/a-z/nail-fungus-overview",
+      "retrieved_date": "2026-11-09",
+      "excerpts": [
+        "Nail fungus can make nails thick, discolored, brittle, or crumbly. Toenails are affected more often than fingernails.",
+        "Over-the-counter remedies may not clear fungal nail infections. A dermatologist can confirm the diagnosis and discuss treatment options.",
+        "Keep nails clean and dry, wear breathable footwear, and avoid sharing nail clippers to reduce spread."
+      ]
+    },
+    {
+      "doc_id": "nhs_fungal_nail",
+      "title": "Fungal nail infection",
+      "organization": "NHS",
+      "url": "https://www.nhs.uk/conditions/fungal-nail-infection/",
+      "retrieved_date": "2026-11-09",
+      "excerpts": [
+        "Fungal nail infections are common. The nail may become thickened, discoloured, and brittle.",
+        "See a pharmacist or GP for advice. Treatment can take months because nails grow slowly.",
+        "See a GP if the infection is severe, painful, or you have diabetes or a weakened immune system."
+      ]
+    },
+    {
+      "doc_id": "aad_nail_care",
+      "title": "Nail care tips",
+      "organization": "American Academy of Dermatology",
+      "url": "https://www.aad.org/public/everyday-care/nail-care-secrets",
+      "retrieved_date": "2026-11-09",
+      "excerpts": [
+        "Trim nails straight across and file sharp edges. Do not trim too short or dig under the nail.",
+        "Wear shoes that fit well and change socks when damp.",
+        "If a nail problem does not improve or is associated with pain, swelling, or drainage, seek medical care."
+      ]
+    }
+  ]
+}

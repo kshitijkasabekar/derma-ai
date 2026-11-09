@@ -1,0 +1,42 @@
+{
+  "class_key": "eczema",
+  "class_name": "Eczema Photos",
+  "documents": [
+    {
+      "doc_id": "aad_eczema_overview",
+      "title": "Eczema types and overview",
+      "organization": "American Academy of Dermatology",
+      "url": "https://www.aad.org/public/diseases/eczema",
+      "retrieved_date": "2026-11-09",
+      "excerpts": [
+        "Eczema refers to a group of conditions that make skin inflamed, itchy, dry, or cracked. Atopic dermatitis is a common form.",
+        "Eczema is not contagious. Flares can be triggered by irritants, allergens, dry air, stress, or infections.",
+        "A dermatologist can help confirm the type of eczema and recommend a care plan."
+      ]
+    },
+    {
+      "doc_id": "aad_eczema_selfcare",
+      "title": "Eczema: self-care",
+      "organization": "American Academy of Dermatology",
+      "url": "https://www.aad.org/public/diseases/eczema/childhood/itch-relief",
+      "retrieved_date": "2026-11-09",
+      "excerpts": [
+        "Keep skin moisturized with a fragrance-free cream or ointment, especially after bathing.",
+        "Use lukewarm water for short baths or showers and choose gentle, fragrance-free cleansers.",
+        "Avoid known irritants such as harsh soaps, wool, and fragranced products when possible."
+      ]
+    },
+    {
+      "doc_id": "nhs_eczema",
+      "title": "Atopic eczema",
+      "organization": "NHS",
+      "url": "https://www.nhs.uk/conditions/atopic-eczema/",
+      "retrieved_date": "2026-11-09",
+      "excerpts": [
+        "Atopic eczema causes the skin to become itchy, dry, cracked, and sore. It is common in children but can occur at any age.",
+        "See a GP if eczema is severe, not improving with emollients, or shows signs of infection such as oozing or fever.",
+        "Treatment typically focuses on moisturizing and reducing inflammation under clinical guidance."
+      ]
+    }
+  ]
+}
