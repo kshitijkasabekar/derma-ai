@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result</title>
+</head>
+<body>
+    <h1>Skin Disease Prediction:</h1>
+    <p><strong>{{ skin_disease_prediction }}</strong></p>
+    <p><em>Educational use only — not a medical diagnosis. Advice does not override this class.</em></p>
+
+    <h2>Educational suggestions (retrieved sources):</h2>
+    <p style="white-space: pre-wrap;">{{ response }}</p>
+
+    {% if citations %}
+    <h3>Sources</h3>
+    <ol>
+      {% for c in citations %}
+      <li>
+        {{ c.organization }} —
+        <a href="{{ c.url }}" target="_blank" rel="noopener noreferrer">{{ c.title }}</a>
+        (retrieved {{ c.retrieved_date }})
+      </li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+
+    {% if used_fallback %}
+    <p><strong>Fallback used:</strong> {{ fallback_reason }}</p>
+    {% endif %}
+</body>
+</html>

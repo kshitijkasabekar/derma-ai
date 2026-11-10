@@ -7,7 +7,6 @@ from typing import Any, Literal
 
 import numpy as np
 
-from skinai.constants import IMAGE_SIZE
 from skinai.data import REPO_ROOT
 
 ModelName = Literal["vgg16", "efficientnet_b0"]

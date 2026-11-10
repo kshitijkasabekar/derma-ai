@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skinai"
+version = "0.1.0"
+description = "Educational skin-lesion classifier with calibrated uncertainty and RAG advice"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "app", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501", "E741"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*" = ["E402", "I001"]
+"app/main.py" = ["E402"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+warn_unused_ignores = false
+check_untyped_defs = false
+files = ["src/skinai"]
+
+# Third-party typing gaps (torch/timm/matplotlib/openai) create noisy false positives.
+[[tool.mypy.overrides]]
+module = [
+  "skinai.evaluate",
+  "skinai.train_torch",
+  "skinai.explain",
+  "skinai.uncertainty",
+  "skinai.advice.providers",
+]
+ignore_errors = true

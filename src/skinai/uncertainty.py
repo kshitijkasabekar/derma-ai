@@ -10,10 +10,8 @@ from __future__ import annotations
 import argparse
 import csv
 import json
-from pathlib import Path
 from typing import Any
 
-import numpy as np
 import pandas as pd
 
 from skinai.abstain import (
@@ -29,7 +27,6 @@ from skinai.calibrate import (
     save_temperature,
     softmax_logits,
 )
-from skinai.constants import CLASS_NAMES
 from skinai.data import REPO_ROOT, load_split, load_xy
 from skinai.inference import ModelName, load_classifier, predict_logits
 from skinai.ood import (

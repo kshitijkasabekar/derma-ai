@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkinAI result</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="wrap">
+    <p class="brand">SkinAI</p>
+    <h1>Result</h1>
+    <p class="disclaimer">{{ disclaimer }}</p>
+
+    <section class="grid">
+      <figure>
+        <figcaption>Uploaded (not stored)</figcaption>
+        <img src="{{ uploaded_url }}" alt="Uploaded image">
+      </figure>
+      {% if gradcam_url %}
+      <figure>
+        <figcaption>Grad-CAM overlay</figcaption>
+        <img src="{{ gradcam_url }}" alt="Grad-CAM overlay">
+      </figure>
+      {% endif %}
+    </section>
+
+    <section>
+      <h2>Prediction</h2>
+      {% if result.ood %}
+        <p class="badge warn">Out of distribution</p>
+        <p>{{ result.message }}</p>
+      {% elif result.abstain %}
+        <p class="badge warn">Uncertain — abstained</p>
+        <p><strong>{{ result.predicted_class }}</strong> (not shown as a confident result)</p>
+        <p>Calibrated confidence: {{ '%.2f'|format(result.confidence) }}</p>
+        <p>{{ result.message }}</p>
+      {% else %}
+        <p><strong>{{ result.predicted_class }}</strong></p>
+        <p>Calibrated confidence: {{ '%.2f'|format(result.confidence) }}</p>
+        <p>{{ result.message }}</p>
+      {% endif %}
+
+      <h3>Calibrated probabilities</h3>
+      <ul>
+        {% for name, prob in result.calibrated_probabilities.items() %}
+        <li>{{ name }}: {{ '%.3f'|format(prob) }}</li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section>
+      <h2>Educational advice</h2>
+      <p class="advice">{{ advice.text }}</p>
+      {% if advice.citations %}
+      <h3>Sources</h3>
+      <ol>
+        {% for c in advice.citations %}
+        <li>
+          {{ c.organization }} —
+          <a href="{{ c.url }}" target="_blank" rel="noopener noreferrer">{{ c.title }}</a>
+          (retrieved {{ c.retrieved_date }})
+        </li>
+        {% endfor %}
+      </ol>
+      {% endif %}
+      {% if advice.used_fallback %}
+      <p class="meta">Fallback: {{ advice.fallback_reason }}</p>
+      {% endif %}
+    </section>
+
+    <p><a href="/">Analyze another image</a></p>
+    <p class="meta">Model: {{ model_name }} · Advice: {{ provider }}</p>
+  </main>
+</body>
+</html>

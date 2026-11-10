@@ -19,7 +19,7 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-from skinai.constants import CLASS_NAMES, IMAGE_SIZE, MALIGNANT_CLASS
+from skinai.constants import IMAGE_SIZE, MALIGNANT_CLASS
 from skinai.data import REPO_ROOT, load_split, load_xy
 from skinai.evaluate import compute_metrics
 

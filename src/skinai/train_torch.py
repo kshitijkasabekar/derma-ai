@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 import time
-from pathlib import Path
 from typing import Any
 
 import numpy as np
@@ -26,6 +25,7 @@ from skinai.models.timm_backbone import (
     freeze_backbone,
     unfreeze_top_blocks,
 )
+from skinai.seed import set_seed
 from skinai.tracking import Tracker
 
 
@@ -36,7 +36,6 @@ def _device():
 
 
 def _run_epoch(model, loader, criterion, optimizer, device, train: bool):
-    import torch
 
     model.train(train)
     total_loss = 0.0
@@ -108,7 +107,7 @@ def train_torch(cfg: dict[str, Any]) -> dict[str, Any]:
     image_size = cfg.get("image_size", list(IMAGE_SIZE))
     image_size = int(image_size[0] if isinstance(image_size, (list, tuple)) else image_size)
     batch_size = int(cfg.get("batch_size", 32))
-    seed = int(cfg.get("seed", 42))
+    set_seed(int(cfg.get("seed", 42)))
     num_workers = int(cfg.get("num_workers", 2))
 
     train_df = load_split_df("train", splits_dir)

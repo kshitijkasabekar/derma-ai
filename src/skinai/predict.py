@@ -5,12 +5,12 @@ from __future__ import annotations
 import json
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Any, Literal
+from typing import Any
 
 import numpy as np
 from PIL import Image
 
-from skinai.calibrate import load_temperature, softmax_logits
+from skinai.calibrate import softmax_logits
 from skinai.constants import CLASS_NAMES, IMAGE_SIZE
 from skinai.data import REPO_ROOT, preprocess_image
 from skinai.explain import explain_image

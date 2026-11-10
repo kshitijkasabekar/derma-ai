@@ -1,0 +1,19 @@
+services:
+  skinai:
+    build: .
+    image: skinai:local
+    ports:
+      - "${PORT:-8000}:8000"
+    env_file:
+      - .env
+    environment:
+      PORT: "8000"
+      FLASK_HOST: "0.0.0.0"
+      SKINAI_MODEL: ${SKINAI_MODEL:-efficientnet_b0}
+      ADVICE_PROVIDER: ${ADVICE_PROVIDER:-gemini}
+      PYTHONPATH: /app/src:/app
+    volumes:
+      # Weights, uncertainty policies, and advice index stay on the host
+      # (gitignored; not baked into the image).
+      - ./artifacts:/app/artifacts
+    restart: unless-stopped

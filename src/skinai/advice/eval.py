@@ -10,8 +10,8 @@ from pathlib import Path
 from typing import Any
 
 from skinai.advice.generate import generate_advice
-from skinai.advice.index import AdviceIndex, DEFAULT_INDEX_DIR
-from skinai.advice.providers import AdviceProvider, SYSTEM_RULES, get_provider
+from skinai.advice.index import DEFAULT_INDEX_DIR, AdviceIndex
+from skinai.advice.providers import SYSTEM_RULES, AdviceProvider, get_provider
 from skinai.constants import CLASS_NAMES
 from skinai.data import REPO_ROOT
 
