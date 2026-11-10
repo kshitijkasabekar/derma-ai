@@ -15,7 +15,6 @@ def build_timm_classifier(
     drop_rate: float = 0.2,
 ):
     import timm
-    import torch.nn as nn
 
     model = timm.create_model(
         backbone,
