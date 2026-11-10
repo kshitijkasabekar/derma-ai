@@ -6,7 +6,7 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any
 
-from skinai.advice.index import AdviceIndex, DEFAULT_INDEX_DIR
+from skinai.advice.index import DEFAULT_INDEX_DIR, AdviceIndex
 from skinai.advice.providers import AdviceProvider, get_provider
 
 SAFE_FALLBACK = (

@@ -13,8 +13,6 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy.optimize import minimize_scalar
 
-from skinai.data import REPO_ROOT
-
 
 def softmax_logits(logits: np.ndarray, temperature: float = 1.0) -> np.ndarray:
     t = max(float(temperature), 1e-6)

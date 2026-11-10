@@ -7,7 +7,6 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from PIL import Image
-from tensorflow.keras.preprocessing.image import img_to_array
 
 from skinai.constants import CLASS_NAMES, IMAGE_SIZE
 
@@ -44,7 +43,7 @@ def preprocess_image(path: Path, image_size: tuple[int, int] = IMAGE_SIZE) -> np
     """Load an RGB image, resize, scale to [0, 1], return (H, W, 3) float32."""
     with Image.open(path) as img:
         img = img.convert("RGB").resize(image_size)
-        arr = img_to_array(img).astype("float32") / 255.0
+        arr = np.asarray(img, dtype=np.float32) / 255.0
     return arr
 
 

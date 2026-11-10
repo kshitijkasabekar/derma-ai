@@ -6,7 +6,6 @@ import os
 from abc import ABC, abstractmethod
 from typing import Any
 
-
 SYSTEM_RULES = """You are a patient-education assistant for an educational skin-image project.
 You do NOT diagnose. You only summarize retrieved reference excerpts.
 
