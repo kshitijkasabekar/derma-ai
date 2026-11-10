@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkinAI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="wrap">
+    <p class="brand">SkinAI</p>
+    <h1>Skin lesion classifier</h1>
+    <p class="lead">Upload a photo for an educational class prediction with calibrated confidence, Grad-CAM, and cited reference text.</p>
+    <p class="disclaimer">{{ disclaimer }}</p>
+
+    {% if error %}
+    <p class="error">{{ error }}</p>
+    {% endif %}
+
+    <form method="POST" action="/" enctype="multipart/form-data" class="upload">
+      <label for="file">Image (JPG/PNG)</label>
+      <input id="file" type="file" name="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png" required>
+      <button type="submit">Analyze</button>
+    </form>
+
+    <p class="meta">Model: {{ model_name }} · Advice: {{ provider }} · API: <code>POST /predict</code> · <code>GET /health</code></p>
+  </main>
+</body>
+</html>

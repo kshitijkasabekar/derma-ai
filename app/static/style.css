@@ -1,0 +1,97 @@
+:root {
+  --bg: #f3efe6;
+  --ink: #1c1914;
+  --muted: #5c564c;
+  --accent: #0f5c4c;
+  --warn: #8a3b12;
+  --card: #fffdf8;
+  --line: #d7d0c3;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, #e7f2ee 0%, transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, #f7e7d6 0%, transparent 50%),
+    var(--bg);
+  line-height: 1.45;
+}
+.wrap {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+.brand {
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 0.5rem;
+  font-weight: 700;
+}
+h1 { margin: 0 0 0.6rem; font-size: 1.9rem; }
+h2 { margin-top: 1.6rem; font-size: 1.2rem; }
+.lead { color: var(--muted); max-width: 40rem; }
+.disclaimer {
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+.upload {
+  margin-top: 1.25rem;
+  display: grid;
+  gap: 0.7rem;
+  max-width: 28rem;
+}
+button {
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover { filter: brightness(1.05); }
+.meta { color: var(--muted); font-size: 0.9rem; }
+.error { color: var(--warn); font-weight: 600; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0;
+}
+figure {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+figcaption {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+img { display: block; width: 100%; height: auto; }
+.badge.warn {
+  display: inline-block;
+  background: #f6e4d8;
+  color: var(--warn);
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.advice { white-space: pre-wrap; }
+a { color: var(--accent); }
+code {
+  background: #ebe5da;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
